@@ -1,0 +1,224 @@
+### growthTwoToOne: A=ToyGeodesic.toyTwoTorus_thisGeodesic_growthTwoToOne B=ToyGeodesicB.growthTwoToOne
+statement_syntactically_equal=true statement_defeq=true
+kernel_recheck A=true B=true
+[axioms] |A|=3 |B|=3 |A∩B|=3 |A∪B|=3 |AΔB|=0 jaccard_distance=0.000000
+[axioms] only_in_A:
+
+[axioms] only_in_B:
+
+[direct] |A|=46 |B|=35 |A∩B|=34 |A∪B|=47 |AΔB|=13 jaccard_distance=0.276596
+[direct] only_in_A:
+Bool
+Bool.true
+Decidable.decide
+Eq.refl
+Int.instDecidableEq
+ToyGeodesic.Z3.posB
+ToyGeodesic.instDecidableEqZ3
+instDecidableAnd
+instDecidableEqBool
+instDecidableEqList
+instDecidableNot
+of_decide_eq_true
+[direct] only_in_B:
+ToyGeodesicB.growthTwoToOne._proof_1_1
+[transitive] |A|=1912 |B|=1913 |A∩B|=1912 |A∪B|=1913 |AΔB|=1 jaccard_distance=0.000523
+[transitive] only_in_A:
+
+[transitive] only_in_B:
+ToyGeodesicB.growthTwoToOne._proof_1_1
+[axioms] A = #[propext, Classical.choice, Quot.sound]
+[axioms] B = #[propext, Classical.choice, Quot.sound]
+[direct] A:
+And
+Bool
+Bool.true
+Decidable.decide
+Eq
+Eq.refl
+Int
+Int.instDecidableEq
+List
+List.cons
+List.nil
+Ne
+OfNat.ofNat
+ToyGeodesic.IPoly
+ToyGeodesic.M
+ToyGeodesic.ToyTwoTorus_ThisGeodesic_GrowthTwoToOne
+ToyGeodesic.Z3
+ToyGeodesic.Z3.Gt
+ToyGeodesic.Z3.Pos
+ToyGeodesic.Z3.add
+ToyGeodesic.Z3.mul
+ToyGeodesic.Z3.neg
+ToyGeodesic.Z3.ofInt
+ToyGeodesic.Z3.one
+ToyGeodesic.Z3.posB
+ToyGeodesic.Z3.zero
+ToyGeodesic.charpoly
+ToyGeodesic.instDecidableEqZ3
+ToyGeodesic.mulVecZ
+ToyGeodesic.pmul
+ToyGeodesic.r
+ToyGeodesic.rInv
+ToyGeodesic.s
+ToyGeodesic.sInv
+ToyGeodesic.smulZ
+ToyGeodesic.vR
+ToyGeodesic.vRinv
+ToyGeodesic.vS
+ToyGeodesic.vSinv
+id
+instDecidableAnd
+instDecidableEqBool
+instDecidableEqList
+instDecidableNot
+instOfNat
+of_decide_eq_true
+[direct] B:
+And
+Eq
+Int
+List
+List.cons
+List.nil
+Ne
+OfNat.ofNat
+ToyGeodesic.IPoly
+ToyGeodesic.M
+ToyGeodesic.ToyTwoTorus_ThisGeodesic_GrowthTwoToOne
+ToyGeodesic.Z3
+ToyGeodesic.Z3.Gt
+ToyGeodesic.Z3.Pos
+ToyGeodesic.Z3.add
+ToyGeodesic.Z3.mul
+ToyGeodesic.Z3.neg
+ToyGeodesic.Z3.ofInt
+ToyGeodesic.Z3.one
+ToyGeodesic.Z3.zero
+ToyGeodesic.charpoly
+ToyGeodesic.mulVecZ
+ToyGeodesic.pmul
+ToyGeodesic.r
+ToyGeodesic.rInv
+ToyGeodesic.s
+ToyGeodesic.sInv
+ToyGeodesic.smulZ
+ToyGeodesic.vR
+ToyGeodesic.vRinv
+ToyGeodesic.vS
+ToyGeodesic.vSinv
+ToyGeodesicB.growthTwoToOne._proof_1_1
+id
+instOfNat
+### aTie: A=ToyGeodesic.toyTwoTorus_thisGeodesic_aTie B=ToyGeodesicB.aTie
+statement_syntactically_equal=true statement_defeq=true
+kernel_recheck A=true B=true
+[axioms] |A|=3 |B|=3 |A∩B|=3 |A∪B|=3 |AΔB|=0 jaccard_distance=0.000000
+[axioms] only_in_A:
+
+[axioms] only_in_B:
+
+[direct] |A|=42 |B|=3 |A∩B|=2 |A∪B|=43 |AΔB|=41 jaccard_distance=0.953488
+[direct] only_in_A:
+And
+Bool
+Bool.true
+Decidable.decide
+Eq
+Eq.refl
+Int
+Int.instDecidableEq
+Int.instNegInt
+List
+List.cons
+List.nil
+Ne
+Neg.neg
+OfNat.ofNat
+ToyGeodesic.A
+ToyGeodesic.IPoly
+ToyGeodesic.M
+ToyGeodesic.Z3
+ToyGeodesic.Z3.add
+ToyGeodesic.Z3.mul
+ToyGeodesic.Z3.neg
+ToyGeodesic.Z3.ofInt
+ToyGeodesic.Z3.one
+ToyGeodesic.Z3.zero
+ToyGeodesic.charpoly
+ToyGeodesic.evalZ
+ToyGeodesic.instDecidableEqZ3
+ToyGeodesic.mulVecZ
+ToyGeodesic.r
+ToyGeodesic.rhoA
+ToyGeodesic.rhoAInv
+ToyGeodesic.s
+ToyGeodesic.smulZ
+ToyGeodesic.vA
+instDecidableAnd
+instDecidableEqList
+instDecidableNot
+instOfNat
+of_decide_eq_true
+[direct] only_in_B:
+ToyGeodesicB.aTie._proof_1_1
+[transitive] |A|=1910 |B|=1911 |A∩B|=1910 |A∪B|=1911 |AΔB|=1 jaccard_distance=0.000523
+[transitive] only_in_A:
+
+[transitive] only_in_B:
+ToyGeodesicB.aTie._proof_1_1
+[axioms] A = #[propext, Classical.choice, Quot.sound]
+[axioms] B = #[propext, Classical.choice, Quot.sound]
+[direct] A:
+And
+Bool
+Bool.true
+Decidable.decide
+Eq
+Eq.refl
+Int
+Int.instDecidableEq
+Int.instNegInt
+List
+List.cons
+List.nil
+Ne
+Neg.neg
+OfNat.ofNat
+ToyGeodesic.A
+ToyGeodesic.IPoly
+ToyGeodesic.M
+ToyGeodesic.ToyTwoTorus_ThisGeodesic_ATie
+ToyGeodesic.Z3
+ToyGeodesic.Z3.add
+ToyGeodesic.Z3.mul
+ToyGeodesic.Z3.neg
+ToyGeodesic.Z3.ofInt
+ToyGeodesic.Z3.one
+ToyGeodesic.Z3.zero
+ToyGeodesic.charpoly
+ToyGeodesic.evalZ
+ToyGeodesic.instDecidableEqZ3
+ToyGeodesic.mulVecZ
+ToyGeodesic.r
+ToyGeodesic.rhoA
+ToyGeodesic.rhoAInv
+ToyGeodesic.s
+ToyGeodesic.smulZ
+ToyGeodesic.vA
+id
+instDecidableAnd
+instDecidableEqList
+instDecidableNot
+instOfNat
+of_decide_eq_true
+[direct] B:
+ToyGeodesic.ToyTwoTorus_ThisGeodesic_ATie
+ToyGeodesicB.aTie._proof_1_1
+id
+'ToyGeodesic.toyTwoTorus_thisGeodesic_growthTwoToOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToyGeodesicB.growthTwoToOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToyGeodesic.toyTwoTorus_thisGeodesic_aTie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToyGeodesicB.aTie' depends on axioms: [propext, Classical.choice, Quot.sound]
