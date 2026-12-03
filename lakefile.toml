@@ -1,0 +1,17 @@
+name = "proofDistance"
+defaultTargets = ["ProofA", "ProofB", "Extract"]
+
+[[lean_lib]]
+name = "Statement"
+srcDir = "upstream"
+
+[[lean_lib]]
+name = "ProofA"
+srcDir = "upstream"
+roots = ["Proof"]
+
+[[lean_lib]]
+name = "ProofB"
+
+[[lean_lib]]
+name = "Extract"
