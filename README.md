@@ -63,3 +63,7 @@ lake env lean Extract.lean > raw_extract_output.txt
 5. Caveat for any optimization use: Goodhart risk (§9.6 of the paper).
 
 License: MIT for our files (`ProofB.lean`, `Extract.lean`, README); `upstream/` © Heywood Geblomi per the source repo (no license file there).
+
+## Related repositories (archived)
+
+- [proof-distance-explained](https://github.com/HeywoodGeblomi/proof-distance-explained): Plain-English note on the first proof-distance comparison from a-to-ratio-lean. Archived (read-only); folded here.
